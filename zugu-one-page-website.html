@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b14">
+  <meta name="description" content="ZUGU is building a smarter way to connect passengers with motorcycle riders in Hoima, Uganda.">
+  <title>ZUGU — Move around Hoima with confidence</title>
+  <style>
+    :root{--ink:#10251c;--muted:#64756c;--green:#078447;--lime:#b9f36b;--dark:#071b14;--paper:#f6f8f5;--line:#e3eae4}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:850;letter-spacing:-1px}.mark{width:38px;height:38px;border-radius:12px;background:var(--green);display:grid;place-items:center;color:white;font-weight:900;font-size:21px}.navlinks{display:flex;align-items:center;gap:28px;color:#506259;font-size:14px;font-weight:650}.navlinks a:hover{color:var(--green)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;background:var(--green);color:white;font-weight:750;font-size:14px;border:1px solid var(--green);box-shadow:0 8px 20px #07844724;transition:.2s}.btn:hover{transform:translateY(-2px);background:#066d3b}.btn.secondary{background:white;color:var(--ink);border-color:var(--line);box-shadow:none}
+    .hero{background:var(--dark);color:white;overflow:hidden;position:relative}.hero:before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,#0b7547 0,transparent 68%);right:-170px;top:-240px;opacity:.55}.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:86px 0 92px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--lime);font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 5px #b9f36b20}.hero h1{font-size:clamp(43px,6vw,72px);line-height:1.02;letter-spacing:-3.5px;margin:20px 0}.hero h1 span{color:var(--lime)}.hero p{font-size:18px;line-height:1.7;color:#c4d2ca;max-width:560px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .secondary{background:#ffffff10;color:white;border-color:#ffffff35}.hero-note{font-size:12px;color:#9eb2a6;margin-top:18px}
+    .visual{min-height:400px;position:relative;display:grid;place-items:center}.orbit{width:min(390px,90%);aspect-ratio:1;border:1px solid #ffffff28;border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#ffffff0d,transparent 65%)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed #ffffff25;border-radius:50%;inset:35px}.orbit:after{inset:78px}.phone{width:205px;height:350px;border:7px solid #dce8df;border-radius:31px;background:#f8fbf8;box-shadow:0 30px 80px #0008;position:relative;padding:18px 13px;color:var(--ink);z-index:2}.phone-top{display:flex;justify-content:space-between;font-size:9px;font-weight:800}.map{height:215px;margin-top:17px;border-radius:17px;background:linear-gradient(35deg,#e0eee2 25%,#d3e6d8 25% 27%,#e8f1e8 27% 52%,#d3e6d8 52% 54%,#e7f0e7 54%);position:relative;overflow:hidden}.road{position:absolute;height:9px;background:white;border:1px solid #d6e1d8;border-radius:8px;transform:rotate(-35deg);width:270px;left:-28px;top:103px}.road.two{transform:rotate(49deg);top:65px;left:-30px;width:270px}.pin{position:absolute;left:51%;top:42%;width:25px;height:25px;background:var(--green);border:4px solid white;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 3px 8px #0002}.phone-label{font-size:11px;font-weight:800;margin-top:12px}.phone-sub{font-size:9px;color:var(--muted);margin-top:4px}.phone-bar{height:28px;border-radius:8px;background:var(--green);margin-top:10px}.float-card{position:absolute;background:white;color:var(--ink);padding:13px 15px;border-radius:15px;box-shadow:0 15px 35px #0003;font-size:12px;font-weight:750;z-index:3}.float-card small{display:block;color:var(--muted);font-weight:500;margin-top:4px}.float-one{top:42px;right:0}.float-two{bottom:48px;left:-5px}
+    section{padding:82px 0}.section-head{max-width:650px;margin-bottom:38px}.kicker{font-size:12px;font-weight:850;letter-spacing:1.4px;text-transform:uppercase;color:var(--green)}h2{font-size:clamp(30px,4vw,45px);letter-spacing:-1.8px;line-height:1.1;margin:12px 0 14px}.lead{font-size:16px;line-height:1.75;color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:19px;padding:25px;background:white}.icon{width:46px;height:46px;border-radius:14px;background:#eaf6ee;color:var(--green);display:grid;place-items:center;font-size:22px;font-weight:850}.card h3{font-size:18px;margin:19px 0 8px}.card p{font-size:14px;line-height:1.7;color:var(--muted);margin:0}
+    .soft{background:var(--paper)}.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.steps{display:grid;gap:18px}.step{display:flex;gap:15px}.num{flex:0 0 34px;height:34px;border-radius:11px;background:#e6f4e9;color:var(--green);display:grid;place-items:center;font-weight:850}.step h3{font-size:16px;margin:2px 0 5px}.step p{font-size:14px;color:var(--muted);line-height:1.6;margin:0}.highlight{background:var(--dark);color:white;border-radius:24px;padding:34px;position:relative;overflow:hidden}.highlight:after{content:"Z";position:absolute;font-size:250px;font-weight:900;color:#ffffff08;right:5px;bottom:-100px}.highlight h3{font-size:28px;letter-spacing:-1px;margin:0 0 12px;position:relative}.highlight p{color:#c2d0c7;line-height:1.75;font-size:14px;position:relative}.pill{display:inline-block;padding:8px 11px;border-radius:99px;background:#b9f36b18;color:var(--lime);font-size:11px;font-weight:800;letter-spacing:.8px;text-transform:uppercase}
+    .cta{background:var(--green);color:white;text-align:center;padding:68px 20px}.cta h2{max-width:700px;margin:12px auto}.cta p{color:#e1f1e7;line-height:1.7;max-width:600px;margin:0 auto 25px}.cta .btn{background:white;color:var(--green);border-color:white;box-shadow:none}.footer{background:var(--dark);color:#d6e1da;padding:28px 0}.footrow{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer small{color:#91a59a}.footer .brand{color:white;font-size:19px}.footer .mark{width:31px;height:31px;font-size:17px}
+    @media(max-width:800px){.navlinks{display:none}.hero-grid{grid-template-columns:1fr;padding:65px 0 45px;gap:10px}.visual{min-height:360px}.float-one{right:2px}.float-two{left:0}.cards{grid-template-columns:1fr}.split{grid-template-columns:1fr;gap:30px}section{padding:65px 0}.hero h1{letter-spacing:-2.5px}}
+    @media(max-width:430px){.wrap{width:min(100% - 30px,1120px)}.nav{height:68px}.hero p{font-size:16px}.visual{transform:scale(.92);margin:0 -15px}.hero-actions .btn{width:100%}.highlight{padding:27px}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#top" aria-label="ZUGU home"><span class="mark">Z</span>ZUGU</a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#how">How it works</a><a href="#riders">For riders</a>
+    </nav>
+    <a class="btn" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="padding:0">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> A smarter way to move</div>
+          <h1>Move around<br><span>Hoima</span> with<br>confidence.</h1>
+          <p>ZUGU is building a simpler way to connect passengers with motorcycle riders. Request a ride, follow your trip and move around with greater convenience.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#how">Discover ZUGU <span aria-hidden="true">→</span></a>
+            <a class="btn secondary" href="#riders">I'm a rider</a>
+          </div>
+          <div class="hero-note">Launching in Hoima, Uganda · Built for local mobility</div>
+        </div>
+        <div class="visual" aria-label="Illustration of a ride booking app">
+          <div class="orbit">
+            <div class="phone">
+              <div class="phone-top"><span>9:41</span><span>● ● ●</span></div>
+              <div class="map"><span class="road"></span><span class="road two"></span><span class="pin"></span></div>
+              <div class="phone-label">Where are you going?</div>
+              <div class="phone-sub">Choose your destination to get started.</div>
+              <div class="phone-bar"></div>
+            </div>
+            <div class="float-card float-one">Ride request <small>Connecting you to a rider</small></div>
+            <div class="float-card float-two">Your journey, simpler <small>Designed around local trips</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">Introducing ZUGU</div>
+          <h2>Local transport, connected.</h2>
+          <p class="lead">Getting around should feel straightforward. ZUGU is being developed to bring passengers and motorcycle riders together through one easy-to-use digital platform, starting in Hoima.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="icon">⌖</div><h3>Find a ride</h3><p>Enter your destination and request a motorcycle ride from the app.</p></article>
+          <article class="card"><div class="icon">◎</div><h3>Stay informed</h3><p>Follow important ride updates and see trip information as your journey progresses.</p></article>
+          <article class="card"><div class="icon">✓</div><h3>Built with accountability</h3><p>Rider verification, trip details and feedback are part of the platform's approach to a more organised experience.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="how">
+      <div class="wrap split">
+        <div>
+          <div class="kicker">How it works</div>
+          <h2>A simple journey from request to arrival.</h2>
+          <p class="lead">ZUGU brings the key steps of a motorcycle trip into one connected experience.</p>
+          <div class="steps" style="margin-top:28px">
+            <div class="step"><span class="num">1</span><div><h3>Set your destination</h3><p>Choose where you want to go using the passenger app.</p></div></div>
+            <div class="step"><span class="num">2</span><div><h3>Connect with a rider</h3><p>Your request is shared with available riders on the platform.</p></div></div>
+            <div class="step"><span class="num">3</span><div><h3>Follow your trip</h3><p>View ride details and follow the journey through the app.</p></div></div>
+            <div class="step"><span class="num">4</span><div><h3>Arrive and share feedback</h3><p>Complete your trip and rate your experience.</p></div></div>
+          </div>
+        </div>
+        <aside class="highlight" id="riders">
+          <span class="pill">For motorcycle riders</span>
+          <h3>More connection. More opportunity.</h3>
+          <p>ZUGU is designed to help riders connect with passengers requesting trips, manage ride activity and view their earnings information in one place.</p>
+          <p>We are preparing our initial rider onboarding as we get ready for launch in Hoima.</p>
+          <a class="btn" href="#contact">Rider & partnership enquiries <span aria-hidden="true">→</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap split">
+        <div>
+          <div class="kicker">Starting in Hoima</div>
+          <h2>Built locally. Ready to grow.</h2>
+          <p class="lead">Our first focus is Hoima City and the wider Hoima area. We want to understand local travel needs, work with the rider community and build a dependable service before expanding further.</p>
+        </div>
+        <div class="cards" style="grid-template-columns:1fr 1fr">
+          <article class="card"><div class="icon">01</div><h3>Start focused</h3><p>Build a strong local rider and passenger network.</p></article>
+          <article class="card"><div class="icon">02</div><h3>Learn and improve</h3><p>Use real feedback to improve the experience.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="wrap">
+        <div class="eyebrow" style="justify-content:center;color:#d8ffb2">Be part of the journey</div>
+        <h2>Let's move Hoima forward.</h2>
+        <p>Interested in becoming a rider, exploring a partnership or learning more about ZUGU? Connect with the team as we prepare for launch.</p>
+        <a class="btn" href="#top">Explore ZUGU <span aria-hidden="true">↑</span></a>
+        <div style="font-size:12px;color:#d6f0df;margin-top:14px">The platform is preparing for launch. App availability will be announced separately.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footrow">
+      <a class="brand" href="#top"><span class="mark">Z</span>ZUGU</a>
+      <small>© <span id="year"></span> ZUGU. Built for local mobility in Uganda.</small>
+      <small>Hoima, Uganda</small>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
